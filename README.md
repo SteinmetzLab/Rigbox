@@ -5,6 +5,8 @@
 
 Rigbox is a high-performance, open-source MATLAB toolbox for managing behavioral neuroscience experiments. Rigbox's main goals are to simplify hardware/software interfacing, behavioral task design, and visual and auditory stimuli presentation. Additionally, Rigbox can time-align datastreams from multiple sources and communicate with a remote database to manage experiment data. Rigbox is mostly object-oriented and highly modular, which simplifies the process of designing experiments. For detailed information, see [the publication](https://www.biorxiv.org/content/10.1101/672204v3). 
 
+**Steinmetz Lab fork.** To set up a rig, ask an agent to follow [AGENTS.md](AGENTS.md). A Timeline PC needs Psychtoolbox too.
+
 ## Requirements
 
 For exploring Rigbox's features and running test experiments, Rigbox only needs to be installed on a single computer.
